@@ -22,6 +22,7 @@ Hi ! Welcome to the Abyss project's wiki.
 * Webpack
 * EsLint
 * SASS
+
 #####Install dependancies :
 ```shell
   npm i
